@@ -1,0 +1,7 @@
+{
+  "package": "deepseek-r2-local-tui-portable",
+  "target": "DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway",
+  "version": "v2.3.0",
+  "arch": "x86_64",
+  "salt": "c2a89c"
+}
